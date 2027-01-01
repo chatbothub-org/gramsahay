@@ -2,24 +2,87 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://sidhabarta.in/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://sidhabarta.in/"/>
     <xhtml:link rel="alternate" hreflang="or-IN" href="https://sidhabarta.in/or/"/>
     <xhtml:link rel="alternate" hreflang="hi-IN" href="https://sidhabarta.in/hi/"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://sidhabarta.in/te/"/>
+    <xhtml:link rel="alternate" hreflang="gu-IN" href="https://sidhabarta.in/gu/"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://sidhabarta.in/kn/"/>
+    <xhtml:link rel="alternate" hreflang="ml-IN" href="https://sidhabarta.in/ml/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sidhabarta.in/"/>
   </url>
   <url>
     <loc>https://sidhabarta.in/or/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://sidhabarta.in/"/>
     <xhtml:link rel="alternate" hreflang="or-IN" href="https://sidhabarta.in/or/"/>
     <xhtml:link rel="alternate" hreflang="hi-IN" href="https://sidhabarta.in/hi/"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://sidhabarta.in/te/"/>
+    <xhtml:link rel="alternate" hreflang="gu-IN" href="https://sidhabarta.in/gu/"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://sidhabarta.in/kn/"/>
+    <xhtml:link rel="alternate" hreflang="ml-IN" href="https://sidhabarta.in/ml/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sidhabarta.in/"/>
   </url>
   <url>
     <loc>https://sidhabarta.in/hi/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://sidhabarta.in/"/>
     <xhtml:link rel="alternate" hreflang="or-IN" href="https://sidhabarta.in/or/"/>
     <xhtml:link rel="alternate" hreflang="hi-IN" href="https://sidhabarta.in/hi/"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://sidhabarta.in/te/"/>
+    <xhtml:link rel="alternate" hreflang="gu-IN" href="https://sidhabarta.in/gu/"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://sidhabarta.in/kn/"/>
+    <xhtml:link rel="alternate" hreflang="ml-IN" href="https://sidhabarta.in/ml/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sidhabarta.in/"/>
+  </url>
+  <url>
+    <loc>https://sidhabarta.in/te/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://sidhabarta.in/"/>
+    <xhtml:link rel="alternate" hreflang="or-IN" href="https://sidhabarta.in/or/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://sidhabarta.in/hi/"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://sidhabarta.in/te/"/>
+    <xhtml:link rel="alternate" hreflang="gu-IN" href="https://sidhabarta.in/gu/"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://sidhabarta.in/kn/"/>
+    <xhtml:link rel="alternate" hreflang="ml-IN" href="https://sidhabarta.in/ml/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sidhabarta.in/"/>
+  </url>
+  <url>
+    <loc>https://sidhabarta.in/gu/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://sidhabarta.in/"/>
+    <xhtml:link rel="alternate" hreflang="or-IN" href="https://sidhabarta.in/or/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://sidhabarta.in/hi/"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://sidhabarta.in/te/"/>
+    <xhtml:link rel="alternate" hreflang="gu-IN" href="https://sidhabarta.in/gu/"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://sidhabarta.in/kn/"/>
+    <xhtml:link rel="alternate" hreflang="ml-IN" href="https://sidhabarta.in/ml/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sidhabarta.in/"/>
+  </url>
+  <url>
+    <loc>https://sidhabarta.in/kn/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://sidhabarta.in/"/>
+    <xhtml:link rel="alternate" hreflang="or-IN" href="https://sidhabarta.in/or/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://sidhabarta.in/hi/"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://sidhabarta.in/te/"/>
+    <xhtml:link rel="alternate" hreflang="gu-IN" href="https://sidhabarta.in/gu/"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://sidhabarta.in/kn/"/>
+    <xhtml:link rel="alternate" hreflang="ml-IN" href="https://sidhabarta.in/ml/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sidhabarta.in/"/>
+  </url>
+  <url>
+    <loc>https://sidhabarta.in/ml/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://sidhabarta.in/"/>
+    <xhtml:link rel="alternate" hreflang="or-IN" href="https://sidhabarta.in/or/"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://sidhabarta.in/hi/"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://sidhabarta.in/te/"/>
+    <xhtml:link rel="alternate" hreflang="gu-IN" href="https://sidhabarta.in/gu/"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://sidhabarta.in/kn/"/>
+    <xhtml:link rel="alternate" hreflang="ml-IN" href="https://sidhabarta.in/ml/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sidhabarta.in/"/>
   </url>
   <url>
     <loc>https://sidhabarta.in/sripurushottampur.html</loc>
